@@ -41,7 +41,12 @@ jobs:
           echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
 
       - name: Check config
-        run: HOME="$(mktemp -d)" strew --dry-run
+        run: |
+          for config in strew.toml box/*/strew.toml; do
+            if [[ -f $config ]]; then
+              HOME="$(mktemp -d)" strew --dry-run --config "$config"
+            fi
+          done
 
   check:
     runs-on: ubuntu-latest
@@ -57,4 +62,4 @@ jobs:
           args: --check .
 
       - name: Check bash scripts
-        run: shellcheck bin/*
+        run: shellcheck bootstrap $(grep -ls '^#!.*bash' bin/*)

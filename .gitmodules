@@ -10,3 +10,6 @@
 [submodule "etc/zsh/plugins/fzf-tab"]
 	path = etc/zsh/plugins/fzf-tab
 	url = https://github.com/Aloxaf/fzf-tab
+[submodule "etc/tmux/plugins/tpm"]
+	path = etc/tmux/plugins/tpm
+	url = https://github.com/tmux-plugins/tpm

@@ -4,10 +4,10 @@ set -euo pipefail
 
 : "${DROPBOX:?DROPBOX is not set}"
 
-require rsync swab update
+require rsync swab topgrade
 
 colour cyan "==> System update"
-update
+topgrade
 
 colour cyan "==> Cleaning \`src\` directory"
 swab "$HOME/src"

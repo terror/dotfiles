@@ -416,6 +416,9 @@ brew "tmux"
 # Program that allows you to count code, quickly
 brew "tokei"
 
+# Upgrade all the things
+brew "topgrade"
+
 # Display directories as trees (with optional color/HTML output)
 brew "tree"
 

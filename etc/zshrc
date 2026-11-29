@@ -170,3 +170,5 @@ eval "$(ocs init zsh)"
 eval "$(starship init zsh)"
 eval "$(wt init zsh)"
 eval "$(zoxide init zsh)"
+
+source: ~/.extrarc

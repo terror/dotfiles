@@ -1,8 +1,24 @@
 [tools]
+"cargo:cargo-audit" = "latest"
+"cargo:cargo-check" = "latest"
+"cargo:cargo-edit" = "latest"
+"cargo:cargo-expand" = "latest"
+"cargo:cargo-nextest" = "latest"
+"cargo:cargo-sort" = "latest"
+"cargo:cargo-tarpaulin" = "latest"
+"cargo:cargo-unused-features" = "latest"
+"cargo:cargo-watch" = "latest"
+"cargo:strew" = "latest"
+"cargo:typos-cli" = "latest"
+"cargo:vim-profiler" = "latest"
+"cargo:zk-cli" = "latest"
+"cargo:https://github.com/terror/typo" = "latest"
+cargo-binstall = "latest"
 node = "latest"
 "npm:@earendil-works/pi-coding-agent" = "latest"
-"npm:agent-browser" = "latest"
+"npm:agent-browser" = { version = "latest", postinstall = "agent-browser install" }
 python = "3.12"
+rust = "stable"
 
 [settings]
-idiomatic_version_file_enable_tools = []
+idiomatic_version_file_enable_tools = ["rust"]

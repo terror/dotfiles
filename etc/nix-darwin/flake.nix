@@ -10,9 +10,20 @@
 
   outputs =
     { nix-darwin, ... }:
+    let
+      host =
+        name:
+        nix-darwin.lib.darwinSystem {
+          modules = [
+            ./configuration.nix
+            {
+              networking.computerName = name;
+              networking.hostName = name;
+            }
+          ];
+        };
+    in
     {
-      darwinConfigurations."Liams-MacBook-Pro" = nix-darwin.lib.darwinSystem {
-        modules = [ ./configuration.nix ];
-      };
+      darwinConfigurations."Liams-MacBook-Pro" = host "Liams-MacBook-Pro";
     };
 }

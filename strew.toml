@@ -6,7 +6,7 @@ shell = [
   ["git submodule update --init --recursive", "Installing submodules"],
   'command -v brew > /dev/null || /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"',
   "brew install just",
-  "just all",
+  "just install",
 ]
 
 [link]
@@ -20,6 +20,7 @@ shell = [
 "~/.claude/settings.json" = "etc/claude/settings.json"
 "~/.claude/skills/dotfiles" = "etc/claude/plugin"
 "~/.codex/AGENTS.md" = "etc/agents.md"
+"~/.codex/config.toml" = "etc/codex/config.toml"
 "~/.config/alacritty/alacritty.toml" = "etc/alacritty.toml"
 "~/.config/gitconfig" = "etc/gitconfig"
 "~/.config/htoprc" = "etc/htoprc"
@@ -34,6 +35,7 @@ shell = [
 "~/.config/opencode/tui.json" = "etc/opencode/tui.json"
 "~/.config/ocs" = "etc/ocs"
 "~/.config/starship.toml" = "etc/starship.toml"
+"~/.config/topgrade.toml" = "etc/topgrade.toml"
 "~/.config/wt/config.toml" = "etc/wt.toml"
 "~/.config/zed/settings.json" = "etc/zed/settings.json"
 "~/.functions" = "etc/bash/functions"
@@ -47,6 +49,7 @@ shell = [
 "~/.ripgreprc" = "etc/ripgreprc"
 "~/.skeleton" = "etc/skeleton"
 "~/.tmux.conf" = "etc/tmux.conf"
+"~/.tmux/plugins/tpm" = "etc/tmux/plugins/tpm"
 "~/.vim" = "etc/vim"
 "~/.vimrc" = "etc/vimrc"
 "~/.vscode" = "etc/vscode"

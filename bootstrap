@@ -30,4 +30,8 @@ curl -fsSL "$url/SHA256SUMS" -o "$tmp/SHA256SUMS"
 
 tar xzf "$tmp/$archive" -C "$tmp"
 
-"$tmp/strew" --verbose
+for config in strew.toml "box/$(uname -n)/strew.toml"; do
+  if [[ -f $config ]]; then
+    "$tmp/strew" --verbose --config "$config"
+  fi
+done
