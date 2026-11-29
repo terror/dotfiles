@@ -15,7 +15,11 @@
     touchIdAuth = true;
   };
 
-  system.defaults.NSGlobalDomain.ApplePressAndHoldEnabled = false;
+  system.defaults.NSGlobalDomain = {
+    ApplePressAndHoldEnabled = false;
+    InitialKeyRepeat = 15;
+    KeyRepeat = 2;
+  };
 
   system.primaryUser = "liam";
 
