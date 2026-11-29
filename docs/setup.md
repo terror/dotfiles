@@ -53,17 +53,12 @@ Then run:
 just darwin NAME
 ```
 
-This installs Nix if needed, and sets the computer name and hostnames to
-`NAME`. After the first run, `just darwin`
+This installs Nix if needed, sets the computer name and hostnames to `NAME`,
+enables Touch ID for `sudo`, and applies the macOS defaults in
+`etc/nix-darwin/configuration.nix`. After the first run, `just darwin`
 picks up the name automatically.
 
-### 5. Apply macOS defaults
-
-```sh
-bash ~/.macos
-```
-
-### 6. Authenticate
+### 5. Authenticate
 
 ```sh
 ssh-keygen -t ed25519
@@ -75,7 +70,7 @@ git remote set-url origin git@github.com:terror/dotfiles.git
 Sign in to the 1Password CLI (`op signin`), so that `opr` can resolve the
 secrets in `etc/secrets.env`.
 
-### 7. Finish up
+### 6. Finish up
 
 - Open a new shell so it picks up `~/.zshrc`.
 - Install the tmux plugins by pressing `C-a I` inside tmux.

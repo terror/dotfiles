@@ -10,7 +10,16 @@
 
   nixpkgs.hostPlatform = "aarch64-darwin";
 
+  security.pam.services.sudo_local = {
+    reattach = true;
+    touchIdAuth = true;
+  };
+
+  system.defaults.NSGlobalDomain.ApplePressAndHoldEnabled = false;
+
   system.primaryUser = "liam";
+
+  system.startup.chime = false;
 
   system.stateVersion = 6;
 }

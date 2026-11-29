@@ -43,7 +43,6 @@ shell = [
 "~/.gitignore.global" = "etc/gitignore.global"
 "~/.haxornewsconfig" = "etc/haxornewsconfig"
 "~/.hushlogin" = "etc/hushlogin"
-"~/.macos" = "etc/macos"
 "~/.npmrc" = "etc/npmrc"
 "~/.pi" = "etc/pi"
 "~/.ripgreprc" = "etc/ripgreprc"
