@@ -10,6 +10,9 @@
 
 /etc/gh/hosts.yml
 
+/etc/vim/black
+/etc/vim/plugged/*
+
 /etc/zsh/compdump
 
 /notes.md
