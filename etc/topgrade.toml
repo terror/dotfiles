@@ -1,3 +1,4 @@
 [misc]
+assume_yes = true
 cleanup = true
 only = ["brew_formula", "brew_cask", "mise", "rustup", "vim", "pi"]
