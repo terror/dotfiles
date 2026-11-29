@@ -12,5 +12,5 @@ My preferences for macOS. I use [strew](https://github.com/terror/strew) to mana
 - [`brewfile`](https://github.com/terror/dotfiles/blob/master/etc/brew/Brewfile): programs
 - [`etc`](https://github.com/terror/dotfiles/tree/master/etc): various configuration files
 - [`functions`](https://github.com/terror/dotfiles/blob/master/etc/bash/functions): miscellaneous bash snippets
-- [`macos`](https://github.com/terror/dotfiles/blob/master/etc/macos): macos-specific settings
+- [`nix-darwin`](https://github.com/terror/dotfiles/tree/master/etc/nix-darwin): macos-specific settings
 - [`nvim`](https://github.com/terror/dotfiles/tree/master/etc/nvim): neovim configuration
