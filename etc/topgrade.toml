@@ -1,4 +1,7 @@
+[commands]
+"Neovim" = "nvim --headless '+Lazy! sync' '+MasonUpdate' +qa"
+
 [misc]
 assume_yes = true
 cleanup = true
-only = ["brew_formula", "brew_cask", "mise", "rustup", "vim", "pi"]
+only = ["brew_formula", "brew_cask", "custom_commands", "mise", "rustup", "pi"]
