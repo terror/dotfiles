@@ -506,6 +506,9 @@ brew "terror/tap/skeleton"
 # Centralized view for all of your tmux panes
 brew "terror/tap/spymux"
 
+# Tool to manage your dotfiles
+brew "terror/tap/strew"
+
 # Configurable project cleaning tool
 brew "terror/tap/swab"
 

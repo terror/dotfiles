@@ -8,7 +8,6 @@
 "cargo:cargo-tarpaulin" = "latest"
 "cargo:cargo-unused-features" = "latest"
 "cargo:cargo-watch" = "latest"
-"cargo:strew" = "latest"
 "cargo:typos-cli" = "latest"
 "cargo:vim-profiler" = "latest"
 "cargo:zk-cli" = "latest"
