@@ -26,6 +26,15 @@
     NSAutomaticSpellingCorrectionEnabled = false;
   };
 
+  system.defaults.finder = {
+    AppleShowAllExtensions = true;
+    FXEnableExtensionChangeWarning = false;
+    FXPreferredViewStyle = "Nlsv";
+    ShowPathbar = true;
+    _FXShowPosixPathInTitle = true;
+    _FXSortFoldersFirst = true;
+  };
+
   system.primaryUser = "liam";
 
   system.startup.chime = false;
