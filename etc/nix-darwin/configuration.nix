@@ -38,7 +38,6 @@
     FXEnableExtensionChangeWarning = false;
     FXPreferredViewStyle = "Nlsv";
     ShowPathbar = true;
-    _FXShowPosixPathInTitle = true;
     _FXSortFoldersFirst = true;
   };
 
