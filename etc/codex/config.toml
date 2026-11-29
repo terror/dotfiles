@@ -2,6 +2,7 @@ personality = "pragmatic"
 model = "gpt-6-astra"
 model_reasoning_effort = "max"
 plan_mode_reasoning_effort = "max"
+notify = ["/Users/liam/.codex/computer-use/Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient", "turn-ended"]
 
 [agents]
 enabled = true
@@ -12,6 +13,7 @@ alternate_screen = "never"
 animations = true
 notifications = false
 resume_cwd = "session"
+screen_reader_detection_done = true
 show_tooltips = false
 status_line = ["model-with-reasoning", "context-remaining", "git-branch"]
 terminal_title = ["project", "git-branch", "status"]
@@ -47,3 +49,171 @@ bearer_token_env_var = "X_BEARER_TOKEN"
 [mcp_servers.x-docs]
 url = "https://docs.x.com/mcp"
 enabled = false
+
+[projects."/Users/liam/src/just-lsp"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/val"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/homebrew-tap"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/treesitter.run"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/kotomori"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/ocs"]
+trust_level = "trusted"
+
+[projects."/Users/liam/dotfiles"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/swab"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/honu"]
+trust_level = "trusted"
+
+[projects."/Users/liam/fork/uv"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/hn"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/mcgill.courses"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/pyproject"]
+trust_level = "trusted"
+
+[projects."/Users/liam/fork/herdr"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/taipan"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/present"]
+trust_level = "trusted"
+
+[projects."/Users/liam/tmp/tax-2026"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/liam.rs"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/subtext"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/later"]
+trust_level = "trusted"
+
+[projects."/Users/liam/fork/owl"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/howl"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/wt"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/pi-prompt-history"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/lab"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/pi-statusline"]
+trust_level = "trusted"
+
+[projects."/Users/liam/fork/filepack"]
+trust_level = "trusted"
+
+[projects."/Users/liam/src/readability"]
+trust_level = "trusted"
+
+[desktop]
+followUpQueueMode = "queue"
+keepRemoteControlAwakeWhilePluggedIn = true
+
+[marketplaces.openai-bundled]
+source_type = "local"
+source = "/Users/liam/.codex/.tmp/bundled-marketplaces/openai-bundled"
+
+[marketplaces.openai-primary-runtime]
+source_type = "local"
+source = "/Users/liam/.cache/codex-runtimes/codex-primary-runtime/plugins/openai-primary-runtime"
+
+[plugins."codex-app-tools@openai-bundled"]
+enabled = true
+
+[plugins."sites@openai-bundled"]
+enabled = true
+
+[plugins."browser@openai-bundled"]
+enabled = true
+
+[plugins."unified-computer-use@openai-bundled"]
+enabled = true
+
+[plugins."visualize@openai-bundled"]
+enabled = true
+
+[plugins."computer-use@openai-bundled"]
+enabled = true
+
+[plugins."documents@openai-primary-runtime"]
+enabled = true
+
+[plugins."pdf@openai-primary-runtime"]
+enabled = true
+
+[plugins."spreadsheets@openai-primary-runtime"]
+enabled = true
+
+[plugins."presentations@openai-primary-runtime"]
+enabled = true
+
+[plugins."template-creator@openai-primary-runtime"]
+enabled = true
+
+[mcp_servers.node_repl]
+args = []
+command = "/Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node_repl"
+startup_timeout_sec = 120
+
+[mcp_servers.node_repl.env]
+NODE_REPL_NATIVE_PIPE_CONNECT_TIMEOUT_MS = "1000"
+NODE_REPL_NODE_MODULE_DIRS = "/Applications/ChatGPT.app/Contents/Resources/cua_node/lib/node_modules"
+NODE_REPL_NODE_PATH = "/Applications/ChatGPT.app/Contents/Resources/cua_node/bin/node"
+NODE_REPL_TRUSTED_CODE_PATHS = "/Users/liam/.codex:/Applications/ChatGPT.app/Contents/Resources/cua_node/lib/node_modules"
+CODEX_HOME = "/Users/liam/.codex"
+BROWSER_USE_AVAILABLE_BACKENDS = "chrome,iab"
+BROWSER_USE_TINYSKY_ENABLED = "1"
+NODE_REPL_INSTRUCTIONS_USE_CASE_BROWSER = ""
+NODE_REPL_INSTRUCTIONS_USE_CASE_CHROME = ""
+NODE_REPL_INSTRUCTIONS_USE_CASE_COMPUTER_USE = ""
+BROWSER_USE_CODEX_APP_BUILD_FLAVOR = "prod"
+BROWSER_USE_CODEX_APP_VERSION = "26.908.70816"
+NODE_REPL_TRUSTED_SERVICES = '{"browser":"/Users/liam/.codex/plugins/cache/openai-bundled/browser/26.908.70816/scripts/browser-service.mjs","sky":"@oai/sky/service"}'
+SKY_CUA_SERVICE_PATH = "/Users/liam/.codex/computer-use/Codex Computer Use.app"
+CODEX_CLI_PATH = "/Applications/ChatGPT.app/Contents/Resources/codex"
+
+[mcp_servers.computer-use]
+command = "./Codex Computer Use.app/Contents/SharedSupport/SkyComputerUseClient.app/Contents/MacOS/SkyComputerUseClient"
+args = ["mcp"]
+cwd = "."
+enabled = false
+
+[hooks.state]
+
+[hooks.state."/Users/liam/fork/uv/.codex/hooks.json:post_tool_use:0:0"]
+trusted_hash = "sha256:7e2cdfb1fb7afdf198c8937daa82c1456bc495c55ad423132dbe19388d5a60d2"
+
+[hooks.state."/Users/liam/fork/uv/.codex/hooks.json:session_start:0:0"]
+trusted_hash = "sha256:ee805f193371603d80dd74d5977556c7a652ebded690e957a37d80a27568dbde"
+
+[notice]
+hide_rate_limit_model_nudge = true
