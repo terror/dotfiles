@@ -1,6 +1,6 @@
 clean = ["~", "~/.cargo", "~/.config"]
 
-create = ["~/.cargo", "~/.config/git", "~/src", "~/tmp"]
+create = ["~/.cargo", "~/src", "~/tmp"]
 
 shell = [
   ["git submodule update --init --recursive", "Installing submodules"],
@@ -22,7 +22,7 @@ shell = [
 "~/.codex/AGENTS.md" = "etc/agents.md"
 "~/.codex/config.toml" = "etc/codex/config.toml"
 "~/.config/alacritty/alacritty.toml" = "etc/alacritty.toml"
-"~/.config/gitconfig" = "etc/gitconfig"
+"~/.config/git/ignore" = "etc/gitignore.global"
 "~/.config/htoprc" = "etc/htoprc"
 "~/.config/jj/config.toml" = "etc/jj.toml"
 "~/.config/kotomori" = "etc/kotomori"
@@ -40,7 +40,6 @@ shell = [
 "~/.config/zed/settings.json" = "etc/zed/settings.json"
 "~/.functions" = "etc/bash/functions"
 "~/.gitconfig" = "etc/gitconfig"
-"~/.gitignore.global" = "etc/gitignore.global"
 "~/.haxornewsconfig" = "etc/haxornewsconfig"
 "~/.hushlogin" = "etc/hushlogin"
 "~/.npmrc" = "etc/npmrc"
