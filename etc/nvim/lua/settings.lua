@@ -2,7 +2,12 @@ require('util')
 
 local home = vim.env.HOME
 local config = home .. '/.config/nvim'
+local state = vim.fn.stdpath('state')
 local cmd = vim.cmd
+
+for _, dir in ipairs({ 'backup', 'swap', 'undo' }) do
+  vim.fn.mkdir(state .. '/' .. dir, 'p')
+end
 
 cmd('colorscheme base16-seti')
 cmd('syntax on')
@@ -16,11 +21,11 @@ opt('o', 'background', 'dark')
 opt('o', 'backspace', 'indent,eol,start')
 opt('o', 'backup', false)
 opt('o', 'backupcopy', 'yes')
-opt('o', 'backupdir', config .. '/backup//')
+opt('o', 'backupdir', state .. '/backup//')
 opt('o', 'belloff', 'all')
 opt('o', 'clipboard', 'unnamed')
 opt('o', 'conceallevel', 2)
-opt('o', 'directory', config .. '/swap//')
+opt('o', 'directory', state .. '/swap//')
 opt('o', 'expandtab', true)
 opt('o', 'foldenable', false)
 opt('o', 'foldmethod', 'marker')
@@ -47,7 +52,7 @@ opt('o', 'termguicolors', true)
 opt('o', 'textwidth', 120)
 opt('o', 'title', true)
 opt('o', 'ttyfast', true)
-opt('o', 'undodir', config .. '/undo//')
+opt('o', 'undodir', state .. '/undo//')
 opt('o', 'undofile', true)
 opt('o', 'visualbell', true)
 opt('o', 'wildignore', '.pyc,.swp')
