@@ -62,4 +62,4 @@ jobs:
           args: --check .
 
       - name: Check bash scripts
-        run: shellcheck bootstrap $(grep -ls '^#!.*bash' bin/*)
+        run: grep -ls '^#!.*bash' bin/* | xargs shellcheck bootstrap

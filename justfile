@@ -11,7 +11,7 @@ brew-dump:
 
 [group: 'dev']
 check:
-  shellcheck bootstrap $(grep -ls '^#!.*bash' bin/*)
+  grep -ls '^#!.*bash' bin/* | xargs shellcheck bootstrap
   stylua --check .
 
 [group: 'install']
