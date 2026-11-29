@@ -26,6 +26,25 @@
     NSAutomaticSpellingCorrectionEnabled = false;
   };
 
+  system.defaults.dock = {
+    autohide = true;
+    mru-spaces = false;
+    persistent-apps = [
+      "/Applications/1Password.app"
+      "/Applications/Alacritty.app"
+      "/System/Applications/Calendar.app"
+      "/Applications/Discord.app"
+      "/Applications/OrbStack.app"
+      "/Applications/Spotify.app"
+      "/Applications/T3 Code (Beta).app"
+      "/Applications/Tailscale.app"
+      "/Applications/Things3.app"
+      "/Applications/Zen.app"
+    ];
+    show-recents = false;
+    tilesize = 120;
+  };
+
   system.defaults.finder = {
     AppleShowAllExtensions = true;
     FXEnableExtensionChangeWarning = false;
