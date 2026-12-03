@@ -552,6 +552,9 @@ cask "font-fira-code"
 cask "font-fontawesome"
 cask "font-inter"
 
+# Web browser
+cask "google-chrome"
+
 # Open-source keystroke visualiser
 cask "keycastr"
 
