@@ -34,6 +34,7 @@ shell = [
 "~/.config/opencode/themes/transparent.json" = "etc/opencode/themes/transparent.json"
 "~/.config/opencode/tui.json" = "etc/opencode/tui.json"
 "~/.config/ocs" = "etc/ocs"
+"~/.config/rex" = "etc/rex"
 "~/.config/starship.toml" = "etc/starship.toml"
 "~/.config/topgrade.toml" = "etc/topgrade.toml"
 "~/.config/wt/config.toml" = "etc/wt.toml"
