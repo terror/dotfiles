@@ -44,9 +44,6 @@ brew "automake"
 # Library for command-line editing
 brew "readline"
 
-# Open-source, cross-platform JavaScript runtime environment
-brew "node"
-
 # AWS Cloud Development Kit - framework for defining AWS infra as code
 brew "aws-cdk"
 
@@ -270,9 +267,6 @@ brew "lima"
 brew "linode-cli"
 
 # Next-gen compiler infrastructure
-brew "llvm"
-
-# Next-gen compiler infrastructure
 brew "llvm@18"
 
 # Language Server for the Lua language
@@ -332,9 +326,6 @@ brew "pkl"
 # Fast, disk space efficient package manager
 brew "pnpm"
 
-# Python package management tool
-brew "poetry"
-
 # PDF rendering library (based on the xpdf-3.0 code base)
 brew "poppler"
 
@@ -346,12 +337,6 @@ brew "proselint"
 
 # Show ps output as a tree
 brew "pstree"
-
-# Fast static code analyzer & language server for Python
-brew "pylyzer"
-
-# Static type checker for Python
-brew "pyright"
 
 # Generic machine emulator and virtualizer
 brew "qemu"
@@ -461,17 +446,11 @@ brew "wifi-password"
 # Allow GNU Readline to be used with arbitrary programs
 brew "with-readline"
 
-# Formatter for python code
-brew "yapf", link: false
-
 # JavaScript package manager
 brew "yarn"
 
 # Programming language designed for robustness, optimality, and clarity
 brew "zig"
-
-# Programming language designed for robustness, optimality, and clarity
-brew "zig@0.15"
 
 # Find security issues in GitHub Actions setups
 brew "zizmor"
