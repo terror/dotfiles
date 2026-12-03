@@ -1,9 +1,13 @@
 [tools]
+bun = "latest"
 "cargo:bacon" = "latest"
 "cargo:cargo-audit" = "latest"
 "cargo:cargo-check" = "latest"
+"cargo:cargo-component" = "latest"
 "cargo:cargo-expand" = "latest"
+"cargo:cargo-fuzz" = "latest"
 "cargo:cargo-insta" = "latest"
+"cargo:cargo-limit" = "latest"
 "cargo:cargo-llvm-cov" = "latest"
 "cargo:cargo-machete" = "latest"
 "cargo:cargo-nextest" = "latest"
@@ -13,19 +17,24 @@
 "cargo:cargo-udeps" = "latest"
 "cargo:cargo-unused-features" = "latest"
 "cargo:cargo-watch" = "latest"
+"cargo:cargo-zigbuild" = "latest"
+"cargo:mdbook" = "latest"
 "cargo:typos-cli" = "latest"
 "cargo:vim-profiler" = "latest"
+"cargo:wasm-pack" = "latest"
 "cargo:zk-cli" = "latest"
 "cargo:https://github.com/terror/typo" = "latest"
 cargo-binstall = "latest"
 node = "latest"
 "npm:@earendil-works/pi-coding-agent" = "latest"
+"npm:@opencode/cli" = { version = "latest", postinstall = "node $MISE_TOOL_INSTALL_PATH/node_modules/@opencode/cli/postinstall.mjs" }
 "npm:@playwright/mcp" = "latest"
 "npm:agent-browser" = { version = "latest", postinstall = "agent-browser install" }
 "npm:chrome-devtools-mcp" = "latest"
 "npm:shadcn" = "latest"
 python = "3.12"
 rust = "stable"
+zig = "latest"
 
 [settings]
 idiomatic_version_file_enable_tools = ["rust"]
