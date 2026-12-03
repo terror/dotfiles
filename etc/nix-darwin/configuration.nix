@@ -10,6 +10,12 @@
 
   nixpkgs.hostPlatform = "aarch64-darwin";
 
+  programs.zsh = {
+    enableBashCompletion = false;
+    enableCompletion = false;
+    promptInit = "";
+  };
+
   security.pam.services.sudo_local = {
     reattach = true;
     touchIdAuth = true;
