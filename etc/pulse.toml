@@ -1,0 +1,17 @@
+attack = 0.6
+bar_gap = 1
+bar_width = 2
+colors = [
+  "#7b3fe4",
+  "#3d6cf2",
+  "#1fb5e8",
+  "#2ee6b0",
+  "#c8e65a",
+  "#ffb347",
+  "#ff6f91",
+]
+decay = 0.12
+headroom = 30.0
+max_frequency = 16000.0
+min_frequency = 30.0
+range = 60.0
