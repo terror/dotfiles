@@ -1,5 +1,5 @@
 [commands]
-"Codex plugins" = "codex plugin add dotfiles@dotfiles"
+"Codex plugins" = "just --justfile ~/dotfiles/justfile codex-plugin"
 "Neovim" = "nvim --headless '+Lazy! sync' '+MasonUpdate' +qa"
 
 [misc]

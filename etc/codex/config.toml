@@ -33,7 +33,7 @@ keepRemoteControlAwakeWhilePluggedIn = true
 
 [marketplaces.dotfiles]
 source_type = "local"
-source = "/Users/liam/dotfiles/etc/claude"
+source = "/Users/liam/dotfiles/etc/codex"
 
 [plugins."codex-app-tools@openai-bundled"]
 enabled = true

@@ -6,6 +6,8 @@
 
 /etc/asciinema/install-id
 
+/etc/codex/plugin/mcp.json
+
 /etc/configstore
 
 /etc/gh/hosts.yml
