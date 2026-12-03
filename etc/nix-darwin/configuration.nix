@@ -33,6 +33,11 @@
     NSAutomaticSpellingCorrectionEnabled = false;
   };
 
+  system.defaults.desktopservices = {
+    DSDontWriteNetworkStores = true;
+    DSDontWriteUSBStores = true;
+  };
+
   system.defaults.dock = {
     autohide = true;
     mru-spaces = false;
