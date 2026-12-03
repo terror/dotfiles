@@ -2,7 +2,7 @@
   homebrew = {
     enable = true;
 
-    onActivation.cleanup = "uninstall";
+    onActivation.cleanup = "check";
 
     taps = [
       {

@@ -85,9 +85,18 @@ Open a new shell so it picks up `~/.zshrc`.
 
 ### Installing software
 
-Add apps and command-line tools to `etc/nix-darwin/homebrew.nix`, then run
-`just darwin`. It also uninstalls Homebrew packages that aren't listed, so
-`brew install` only lasts until the next run.
+Install apps and command-line tools with `brew add`, which runs `brew install`
+and adds the package to `etc/nix-darwin/homebrew.nix`:
+
+```sh
+brew add NAME
+brew add --cask NAME
+```
+
+`brew drop NAME` uninstalls a package and removes it from the list.
+
+`just darwin` stops if Homebrew has packages that aren't in the list. Record
+them with `brew add`, or uninstall them.
 
 Add language runtimes and cargo and npm packages to `etc/mise/config.toml`,
 then run `mise install`.

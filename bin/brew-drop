@@ -1,0 +1,43 @@
+#!/usr/bin/env python3
+
+import subprocess, sys
+from pathlib import Path
+
+HOMEBREW = Path(__file__).resolve().parent.parent / 'etc/nix-darwin/homebrew.nix'
+
+def bounds(text, section):
+  header = f'    {section} = [\n'
+  start = text.index(header) + len(header)
+  return start, text.index('\n    ];\n', start)
+
+def entry(chunk):
+  return next(
+    line.strip().removeprefix('name = ').strip('";')
+    for line in chunk.splitlines()
+    if not line.strip().startswith(('#', '{'))
+  )
+
+def drop(text, section, name):
+  start, end = bounds(text, section)
+
+  chunks = [
+    chunk
+    for chunk in text[start:end].split('\n\n')
+    if entry(chunk) != name and not entry(chunk).endswith(f'/{name}')
+  ]
+
+  return text[:start] + '\n\n'.join(chunks) + text[end:]
+
+if __name__ == '__main__':
+  args = sys.argv[1:]
+
+  subprocess.run(['brew', 'uninstall', *args], check=True)
+  subprocess.run(['brew', 'autoremove'], check=True)
+
+  text = HOMEBREW.read_text()
+
+  for name in [arg for arg in args if not arg.startswith('-')]:
+    for section in ['brews', 'casks']:
+      text = drop(text, section, name)
+
+  HOMEBREW.write_text(text)

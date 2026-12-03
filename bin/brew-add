@@ -1,0 +1,73 @@
+#!/usr/bin/env python3
+
+import json, subprocess, sys
+from pathlib import Path
+
+HOMEBREW = Path(__file__).resolve().parent.parent / 'etc/nix-darwin/homebrew.nix'
+
+def bounds(text, section):
+  header = f'    {section} = [\n'
+  start = text.index(header) + len(header)
+  return start, text.index('\n    ];\n', start)
+
+def entry(chunk):
+  return next(
+    line.strip().removeprefix('name = ').strip('";')
+    for line in chunk.splitlines()
+    if not line.strip().startswith(('#', '{'))
+  )
+
+def add(text, section, name, desc):
+  start, end = bounds(text, section)
+
+  chunks = text[start:end].split('\n\n')
+
+  if any(entry(chunk) == name for chunk in chunks):
+    return text
+
+  def key(name):
+    return ('/' in name, name)
+
+  index = next(
+    (i for i, chunk in enumerate(chunks) if key(entry(chunk)) > key(name)),
+    len(chunks),
+  )
+
+  chunks.insert(index, (f'      # {desc}\n' if desc else '') + f'      "{name}"')
+
+  return text[:start] + '\n\n'.join(chunks) + text[end:]
+
+def package(name, cask):
+  info = json.loads(
+    subprocess.run(
+      ['brew', 'info', '--json=v2', *(['--cask'] if cask else []), name],
+      check=True,
+      capture_output=True,
+      text=True,
+    ).stdout
+  )
+
+  if info['formulae']:
+    formula = info['formulae'][0]
+    return 'brews', formula['full_name'], formula['desc']
+
+  cask = info['casks'][0]
+
+  return 'casks', cask['full_token'], cask['desc']
+
+if __name__ == '__main__':
+  args = sys.argv[1:]
+
+  subprocess.run(['brew', 'install', *args], check=True)
+
+  text = HOMEBREW.read_text()
+
+  for name in [arg for arg in args if not arg.startswith('-')]:
+    section, name, desc = package(name, '--cask' in args)
+
+    if name.count('/') == 2:
+      text = add(text, 'taps', name.rsplit('/', 1)[0], None)
+
+    text = add(text, section, name, desc)
+
+  HOMEBREW.write_text(text)
