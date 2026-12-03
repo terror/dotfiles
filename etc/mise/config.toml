@@ -20,7 +20,10 @@
 cargo-binstall = "latest"
 node = "latest"
 "npm:@earendil-works/pi-coding-agent" = "latest"
+"npm:@playwright/mcp" = "latest"
 "npm:agent-browser" = { version = "latest", postinstall = "agent-browser install" }
+"npm:chrome-devtools-mcp" = "latest"
+"npm:shadcn" = "latest"
 python = "3.12"
 rust = "stable"
 
