@@ -9,6 +9,10 @@ install host=`scutil --get LocalHostName`: (darwin host) mise hooks mcp plugins
 check:
   hk check --all
 
+[group: 'maintenance']
+clean:
+  bin/clean
+
 [group: 'install']
 bootstrap:
   ./bootstrap
