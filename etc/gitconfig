@@ -12,7 +12,6 @@ verbose = True
 
 [core]
 editor = nvim
-hooksPath = "/Users/liam/.hooks"
 pager = delta
 
 [diff]
