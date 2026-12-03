@@ -35,6 +35,10 @@ browser = google-chrome
 clean = ~/.bin/codex-config-clean
 required = true
 
+[filter "pi-settings"]
+clean = ~/.bin/pi-settings-clean
+required = true
+
 [filter "lfs"]
 clean = git-lfs clean -- %f
 process = git-lfs filter-process

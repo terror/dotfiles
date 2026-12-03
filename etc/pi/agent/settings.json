@@ -1,5 +1,4 @@
 {
-  "lastChangelogVersion": "1.6.0",
   "defaultProvider": "deepseek",
   "defaultModel": "deepseek-flash",
   "modelThinkingLevels": {
@@ -13,15 +12,10 @@
   "quietStartup": "header",
   "collapseChangelog": true,
   "theme": "dark",
-  "deviceId": "5b8a1616-bad1-4035-aabf-3b703a4d17f9",
   "packages": [
     "git:github.com/terror/pi-prompt-history@master",
     "npm:@tintinweb/pi-subagents",
     "npm:pi-web-access",
     "git:github.com/terror/pi-statusline@master"
-  ],
-  "extensionChangelogVersions": {
-    "{\"source\":\"npm:@tintinweb/pi-subagents\",\"scope\":\"user\"}": "0.26.1",
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0"
-  }
+  ]
 }

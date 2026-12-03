@@ -1,0 +1,12 @@
+#!/usr/bin/env python3
+
+import json, sys
+
+STATE = ['deviceId', 'extensionChangelogVersions', 'lastChangelogVersion']
+
+settings = json.load(sys.stdin)
+
+for key in STATE:
+  settings.pop(key, None)
+
+sys.stdout.write(json.dumps(settings, indent=2, ensure_ascii=False) + '\n')

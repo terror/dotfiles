@@ -1,1 +1,2 @@
 etc/codex/config.toml filter=codex
+etc/pi/agent/settings.json filter=pi-settings
