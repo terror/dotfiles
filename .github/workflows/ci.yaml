@@ -16,26 +16,6 @@ defaults:
     shell: bash
 
 jobs:
-  check-workflow:
-    runs-on: ubuntu-latest
-
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
-        with:
-          persist-credentials: false
-
-      - name: Download actionlint
-        id: actionlint
-        run:
-          bash <(curl
-          https://raw.githubusercontent.com/rhysd/actionlint/main/scripts/download-actionlint.bash)
-
-      - name: Check workflow
-        run: |
-          "$ACTIONLINT" -color
-        env:
-          ACTIONLINT: ${{ steps.actionlint.outputs.executable }}
-
   check-config:
     runs-on: ubuntu-latest
 
@@ -66,15 +46,10 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: JohnnyMorganz/stylua-action@479972f01e665acfcba96ada452c36608bdbbb5e
-        name: Check lua formatting
-        with:
-          token: ${{ secrets.GITHUB_TOKEN }}
-          version: latest
-          args: --check .
+      - uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92
 
-      - name: Check bash scripts
-        run: grep -ls '^#!.*bash' bin/* | xargs shellcheck bootstrap
+      - name: Check
+        run: hk check --all
 
   zizmor:
     runs-on: ubuntu-latest

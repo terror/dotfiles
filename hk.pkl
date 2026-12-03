@@ -1,0 +1,32 @@
+amends "hk:/Config.pkl"
+
+steps {
+  ["actionlint"] {
+    glob = ".github/workflows/*.yaml"
+    check = "actionlint {{files}}"
+  }
+  ["nixfmt"] {
+    glob = "**/*.nix"
+    check = "nixfmt --check {{files}}"
+    fix = "nixfmt {{files}}"
+  }
+  ["ruff"] {
+    glob = "bin/*"
+    check = "grep -l '^#!.*python' {{files}} | xargs -r ruff check"
+    fix = "grep -l '^#!.*python' {{files}} | xargs -r ruff check --fix"
+  }
+  ["shellcheck"] {
+    glob = List("bin/*", "bootstrap")
+    check = "grep -l '^#!.*bash' {{files}} | xargs -r shellcheck"
+  }
+  ["shfmt"] {
+    glob = List("bin/*", "bootstrap")
+    check = "grep -l '^#!.*bash' {{files}} | xargs -r shfmt -d -i 2 -bn -ci -sr"
+    fix = "grep -l '^#!.*bash' {{files}} | xargs -r shfmt -w -i 2 -bn -ci -sr"
+  }
+  ["stylua"] {
+    glob = "**/*.lua"
+    check = "stylua --check {{files}}"
+    fix = "stylua {{files}}"
+  }
+}
