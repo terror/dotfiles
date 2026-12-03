@@ -41,20 +41,8 @@ require('lazy').setup({
   -- LSP Progress lualine component.
   'arkav/lualine-lsp-progress',
 
-  -- Vim syntax for TOML.
-  {
-    'cespare/vim-toml',
-    ft = { 'toml' },
-  },
-
-  -- EditorConfig plugin for Vim.
-  {
-    'editorconfig/editorconfig-vim',
-    event = 'BufReadPre',
-  },
-
   -- A statusline plugin written in pure lua.
-  'hoob3rt/lualine.nvim',
+  'nvim-lualine/lualine.nvim',
 
   -- A completion plugin for neovim written in Lua.
   {
@@ -123,7 +111,7 @@ require('lazy').setup({
     event = 'BufAdd',
     dependencies = {
       -- Provides Nerd Font icons (glyphs) for use by neovim plugins.
-      'kyazdani42/nvim-web-devicons',
+      'nvim-tree/nvim-web-devicons',
     },
   },
 
@@ -133,16 +121,10 @@ require('lazy').setup({
     ft = { 'glsl', 'vert', 'frag', 'geom', 'tesc', 'tese', 'comp' },
   },
 
-  -- A plugin that lets you comment stuff out.
-  {
-    'tpope/vim-commentary',
-    keys = { 'gc', 'gcc', { 'gc', mode = 'v' } },
-  },
-
   -- Portable package manager for Neovim.
   {
-    'williamboman/mason.nvim',
-    dependencies = { 'williamboman/mason-lspconfig.nvim' },
+    'mason-org/mason.nvim',
+    dependencies = { 'mason-org/mason-lspconfig.nvim' },
   },
 
   -- Vim and Neovim plugin to reveal the commit messages under the cursor.

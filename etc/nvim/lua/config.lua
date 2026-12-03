@@ -80,6 +80,7 @@ require('nvim-treesitter').install({
   'python',
   'rust',
   'scala',
+  'toml',
   'tsx',
   'typescript',
   'typst',
