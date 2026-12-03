@@ -29,9 +29,14 @@ This downloads `strew` and applies `strew.toml`, which:
 
 - Links config files into `~`.
 - Initializes git submodules (the zsh plugins and tpm).
-- Installs Homebrew and `just`, then runs `just install`, which installs the
-  Brewfile and then the mise tools in `etc/mise/config.toml`: Rust, Node,
-  Python, and the cargo and npm packages.
+- Installs Homebrew and `just`, then runs `just install`, which:
+  - Installs the Brewfile.
+  - Installs the mise tools in `etc/mise/config.toml`: Rust, Node, Python,
+    and the cargo and npm packages.
+  - Trusts the repository's `mise.toml` and installs the linters pinned in
+    it.
+  - Installs the `hk` pre-commit hook, which runs the checks in `hk.pkl`.
+  - Loads the MCP servers in `etc/mcp.json` into Codex and OpenCode.
 
 It then applies `box/NAME/strew.toml` if one exists for this machine's
 hostname.
@@ -75,6 +80,12 @@ secrets in `etc/secrets.env`.
 - Open a new shell so it picks up `~/.zshrc`.
 - Install the tmux plugins by pressing `C-a I` inside tmux.
 - Launch `nvim` once, so lazy.nvim can install its plugins.
+
+### MCP servers
+
+`etc/mcp.json` lists the MCP servers for every agent. Claude Code and pi read
+it directly. Codex and OpenCode get converted copies, so run `just mcp` after
+editing it. `topgrade` also runs `just mcp`.
 
 ### Machine-specific config
 
