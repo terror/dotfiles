@@ -3,7 +3,9 @@ alias c := check
 default:
   just --list
 
-install host=`scutil --get LocalHostName`: (darwin host) mise hooks mcp plugins
+[group: 'install']
+bootstrap:
+  ./bootstrap
 
 [group: 'dev']
 check:
@@ -12,10 +14,6 @@ check:
 [group: 'maintenance']
 clean:
   bin/clean
-
-[group: 'install']
-bootstrap:
-  ./bootstrap
 
 [group: 'install']
 darwin host=`scutil --get LocalHostName`: nix
@@ -35,6 +33,9 @@ hooks: mise
   mise exec -- hk install
 
 [group: 'install']
+install host=`scutil --get LocalHostName`: (darwin host) mise hooks mcp plugins
+
+[group: 'install']
 mcp:
   bin/mcp-sync
 
@@ -42,11 +43,6 @@ mcp:
 mise:
   mise trust
   mise install
-
-[group: 'install']
-plugins:
-  ~/.tmux/plugins/tpm/bin/install_plugins
-  nvim --headless '+Lazy! restore' +qa
 
 [group: 'install']
 nix:
@@ -57,3 +53,8 @@ nix:
     curl --proto '=https' --tlsv1.2 -sSf -L https://install.determinate.systems/nix \
       | sh -s -- install
   fi
+
+[group: 'install']
+plugins:
+  ~/.tmux/plugins/tpm/bin/install_plugins
+  nvim --headless '+Lazy! restore' +qa
