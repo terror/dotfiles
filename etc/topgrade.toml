@@ -1,8 +1,9 @@
 [commands]
 "MCP servers" = "just --justfile ~/dotfiles/justfile mcp"
 "Neovim" = "nvim --headless '+Lazy! sync' '+MasonUpdate' +qa"
+"Submodules" = "git -C ~/dotfiles submodule update --remote"
 
 [misc]
 assume_yes = true
 cleanup = true
-only = ["brew_formula", "brew_cask", "custom_commands", "mise", "rustup"]
+only = ["brew_formula", "brew_cask", "custom_commands", "mise", "rustup", "tmux"]
