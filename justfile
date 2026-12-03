@@ -32,9 +32,8 @@ darwin host=`scutil --get LocalHostName`: nix
   fi
 
 [group: 'install']
-codex-plugin:
-  cp etc/mcp.json etc/codex/plugin/mcp.json
-  codex plugin add dotfiles@dotfiles
+mcp:
+  bin/mcp-sync
 
 [group: 'install']
 mise: brew

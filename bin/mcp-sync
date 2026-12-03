@@ -1,0 +1,37 @@
+#!/usr/bin/env python3
+
+import json, shutil, subprocess
+from pathlib import Path
+
+DOTFILES = Path(__file__).resolve().parent.parent
+
+MCP = DOTFILES / 'etc/mcp.json'
+
+def codex():
+  shutil.copy(MCP, DOTFILES / 'etc/codex/plugin/mcp.json')
+  subprocess.run(['codex', 'plugin', 'add', 'dotfiles@dotfiles'], check=True)
+
+def opencode(servers):
+  def convert(server):
+    if 'url' in server:
+      return {'type': 'remote', 'url': server['url']}
+
+    return {
+      'type': 'local',
+      'command': [server['command'], *server.get('args', [])],
+    }
+
+  config = {
+    'mcp': {
+      'servers': {name: convert(server) for name, server in servers.items()},
+    },
+  }
+
+  path = Path.home() / '.config/opencode/opencode.json'
+
+  path.write_text(json.dumps(config, indent=2) + '\n')
+
+if __name__ == '__main__':
+  servers = json.loads(MCP.read_text())['mcpServers']
+  codex()
+  opencode(servers)
