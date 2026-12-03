@@ -46,3 +46,4 @@ quit-after-last-window-closed = true
 window-save-state = always
 
 keybind = cmd+w=quit
+keybind = global:cmd+grave_accent=toggle_quick_terminal
