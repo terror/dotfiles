@@ -43,5 +43,6 @@ window-height = 59
 
 confirm-close-surface = false
 quit-after-last-window-closed = true
+window-save-state = always
 
 keybind = cmd+w=quit
