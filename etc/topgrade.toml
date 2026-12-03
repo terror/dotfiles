@@ -2,6 +2,7 @@
 "MCP servers" = "just --justfile ~/dotfiles/justfile mcp"
 "Neovim" = "nvim --headless '+Lazy! sync' '+MasonUpdate' +qa"
 "Submodules" = "git -C ~/dotfiles submodule update --remote"
+"nix-darwin" = "nix flake update --flake ~/dotfiles/etc/nix-darwin && just --justfile ~/dotfiles/justfile darwin"
 
 [misc]
 assume_yes = true
