@@ -485,9 +485,6 @@
       # Anthropic's official Claude AI desktop app
       "claude"
 
-      # Tool to remove unnecessary files and folders from disk
-      "cleanmymac"
-
       # OpenAI's coding agent that runs in your terminal
       "codex"
 
