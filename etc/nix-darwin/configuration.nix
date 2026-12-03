@@ -22,6 +22,7 @@
   };
 
   system.defaults.NSGlobalDomain = {
+    AppleInterfaceStyle = "Dark";
     ApplePressAndHoldEnabled = false;
     InitialKeyRepeat = 15;
     KeyRepeat = 2;
@@ -37,6 +38,7 @@
     mru-spaces = false;
     show-recents = false;
     tilesize = 120;
+    wvous-br-corner = 1;
   };
 
   system.defaults.finder = {
@@ -46,6 +48,10 @@
     ShowPathbar = true;
     _FXSortFoldersFirst = true;
   };
+
+  system.defaults.screencapture.location = "~/Library/CloudStorage/Dropbox/media";
+
+  system.defaults.trackpad.Clicking = true;
 
   system.primaryUser = "liam";
 
