@@ -1,0 +1,47 @@
+font-family = CaskaydiaCove NF
+font-size = 12
+font-thicken = true
+
+background = #151718
+foreground = #d6d6d6
+cursor-color = #d6d6d6
+cursor-text = #151718
+bold-color = bright
+
+palette = 0=#151718
+palette = 1=#cd3f45
+palette = 2=#9fca56
+palette = 3=#e6cd69
+palette = 4=#55b5db
+palette = 5=#a074c4
+palette = 6=#55dbbe
+palette = 7=#d6d6d6
+palette = 8=#41535b
+palette = 9=#cd3f45
+palette = 10=#9fca56
+palette = 11=#e6cd69
+palette = 12=#55b5db
+palette = 13=#a074c4
+palette = 14=#55dbbe
+palette = 15=#ffffff
+
+cursor-style-blink = false
+shell-integration-features = no-cursor
+
+term = xterm-256color
+
+macos-option-as-alt = true
+macos-titlebar-style = hidden
+
+mouse-hide-while-typing = true
+
+window-padding-x = 2
+window-padding-y = 2
+window-padding-balance = true
+window-width = 199
+window-height = 59
+
+confirm-close-surface = false
+quit-after-last-window-closed = true
+
+keybind = cmd+w=quit

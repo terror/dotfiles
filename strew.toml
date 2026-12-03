@@ -20,6 +20,7 @@ shell = [
 "~/.codex/AGENTS.md" = "etc/agents.md"
 "~/.codex/config.toml" = "etc/codex/config.toml"
 "~/.config/alacritty/alacritty.toml" = "etc/alacritty.toml"
+"~/.config/ghostty/config.ghostty" = "etc/ghostty/config.ghostty"
 "~/.config/git/ignore" = "etc/gitignore.global"
 "~/.config/htoprc" = "etc/htoprc"
 "~/.config/jj/config.toml" = "etc/jj.toml"

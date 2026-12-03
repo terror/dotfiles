@@ -517,6 +517,9 @@
 
       "font-inter"
 
+      # Terminal emulator that uses platform-native UI and GPU acceleration
+      "ghostty"
+
       # Web browser
       "google-chrome"
 
