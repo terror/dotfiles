@@ -63,7 +63,7 @@ rex.action({
       ["interface.pane_padding.vertical"] = 8,
       ["interface.panes.density"] = "compact",
       ["interface.panes.headers"] = "hidden",
-      ["interface.toolbar.auto_hide_toolbar"] = "hidden",
+      ["interface.toolbar.auto_hide_toolbar"] = "always_show",
       ["terminal.advanced_fonts.ligatures"] = true,
       ["terminal.cursor.blink"] = "off",
       ["terminal.cursor.style"] = "block",
