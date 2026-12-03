@@ -1,0 +1,17 @@
+#!/usr/bin/env python3
+
+import re, sys
+
+STATE = re.compile(
+  r'^\[(projects\.|hooks\.state|marketplaces\.|notice\]|mcp_servers\.(node_repl|computer-use)\b)'
+)
+
+lines, skip = [], False
+
+for line in sys.stdin:
+  if line.startswith('['):
+    skip = bool(STATE.match(line))
+  if not skip:
+    lines.append(line)
+
+sys.stdout.write(re.sub(r'\n{3,}', '\n\n', ''.join(lines)).rstrip('\n') + '\n')

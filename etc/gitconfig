@@ -29,6 +29,10 @@ difftool = true
 [web]
 browser = google-chrome
 
+[filter "codex"]
+clean = ~/.bin/codex-config-clean
+required = true
+
 [filter "lfs"]
 clean = git-lfs clean -- %f
 process = git-lfs filter-process
