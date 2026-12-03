@@ -62,6 +62,7 @@ This:
 - Trusts the repository's `mise.toml` and installs the linters pinned in it.
 - Installs the `hk` pre-commit hook, which runs the checks in `hk.pkl`.
 - Loads the MCP servers in `etc/mcp.json` into Codex and OpenCode.
+- Installs the tmux and Neovim plugins.
 
 After the first run, `just install` and `just darwin` pick up the name
 automatically.
@@ -80,9 +81,7 @@ secrets in `etc/secrets.env`.
 
 ### 6. Finish up
 
-- Open a new shell so it picks up `~/.zshrc`.
-- Install the tmux plugins by pressing `C-a I` inside tmux.
-- Launch `nvim` once, so lazy.nvim can install its plugins.
+Open a new shell so it picks up `~/.zshrc`.
 
 ### Installing software
 

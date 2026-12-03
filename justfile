@@ -3,7 +3,7 @@ alias c := check
 default:
   just --list
 
-install host=`scutil --get LocalHostName`: (darwin host) mise hooks mcp
+install host=`scutil --get LocalHostName`: (darwin host) mise hooks mcp plugins
 
 [group: 'dev']
 check:
@@ -38,6 +38,11 @@ mcp:
 mise:
   mise trust
   mise install
+
+[group: 'install']
+plugins:
+  ~/.tmux/plugins/tpm/bin/install_plugins
+  nvim --headless '+Lazy! restore' +qa
 
 [group: 'install']
 nix:
