@@ -410,8 +410,6 @@ brew "tree"
 # Parser generator tool
 brew "tree-sitter-cli"
 
-# Language Server Protocol implementation for TypeScript wrapping tsserver
-brew "typescript-language-server", link: false
 
 # Markup-based typesetting system
 brew "typst"
