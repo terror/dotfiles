@@ -467,9 +467,6 @@
       # Terminal interface for Antigravity agents
       "antigravity-cli"
 
-      # Chromium based browser
-      "arc"
-
       # Microsoft Azure CLI 2.0
       "azure-cli"
 
