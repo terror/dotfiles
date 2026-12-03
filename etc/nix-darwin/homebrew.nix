@@ -219,9 +219,6 @@
       # Powerful, lightweight programming language
       "lua"
 
-      # Language Server for the Lua language
-      "lua-language-server"
-
       # Java-based project management
       "maven"
 
