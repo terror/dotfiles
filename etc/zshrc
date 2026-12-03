@@ -19,6 +19,7 @@ zstyle ':completion:*:descriptions' format "%U%B%d%b%u"
 zstyle ':completion:*:messages' format "%F{blue}%d%f"
 
 autoload -Uz compinit
+rm -f ~/.zsh/compdump(N.mh+24)
 compinit -C -d ~/.zsh/compdump
 
 INITIAL_PATH_ELEMENTS=(${(s/:/)PATH})
