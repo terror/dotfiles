@@ -60,5 +60,7 @@ shell = [
 "~/Library/Application Support/Code/User/keybindings.json" = "etc/vscode/keybindings.json"
 "~/Library/Application Support/Code/User/settings.json" = "etc/vscode/settings.json"
 "~/Library/Application Support/Code/User/snippets" = "etc/vscode/snippets"
+"~/.zprofile" = "etc/zprofile"
 "~/.zsh" = "etc/zsh"
+"~/.zshenv" = "etc/zshenv"
 "~/.zshrc" = "etc/zshrc"
