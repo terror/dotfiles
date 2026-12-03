@@ -2,7 +2,7 @@
 
 words=$(
   echo \
-  '(unwrap
+    '(unwrap
     |FIXME
     |TODO
     |XXX
@@ -11,6 +11,6 @@ words=$(
     |unsafe
     |#\[ignore\]
    )' | tr -d '[:space:]'
- )
+)
 
 fd --glob '*.rs' | xargs rg -w "$words"

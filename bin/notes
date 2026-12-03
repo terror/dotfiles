@@ -85,15 +85,15 @@ query() {
 
 main() {
   case "$1" in
-  "") enter ;;
-  help) help ;;
-  d | daily) daily ;;
-  k | keybindings) keybindings ;;
-  s | search) search ;;
-  *)
-    echo 'error: Invalid command' >&2
-    return 1
-    ;;
+    "") enter ;;
+    help) help ;;
+    d | daily) daily ;;
+    k | keybindings) keybindings ;;
+    s | search) search ;;
+    *)
+      echo 'error: Invalid command' >&2
+      return 1
+      ;;
   esac
 }
 

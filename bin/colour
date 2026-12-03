@@ -21,7 +21,7 @@ color="$1"
 shift
 
 case "$color" in
-  black|red|green|yellow|blue|magenta|cyan|white)
+  black | red | green | yellow | blue | magenta | cyan | white)
     "$color" "$@"
     ;;
   *)

@@ -3,7 +3,6 @@
 
 import argparse
 import dataclasses
-import enum
 import functools
 import json
 import os

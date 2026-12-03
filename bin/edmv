@@ -12,8 +12,8 @@ def die(msg='', code=1):
   sys.stderr.flush()
   exit(code)
 
-def dups(l):
-  return [x for x in l if l.count(x) > 1]
+def dups(items):
+  return [x for x in items if items.count(x) > 1]
 
 def cli():
   parser = argparse.ArgumentParser(prog="edmv", description=__doc__)

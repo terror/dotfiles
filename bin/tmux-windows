@@ -3,21 +3,23 @@
 get_worktree_info() {
   local pane_path="$1"
 
-  cd "$pane_path" 2>/dev/null || { echo "$pane_path"; return; }
+  cd "$pane_path" 2> /dev/null || {
+    echo "$pane_path"; return
+  }
 
-  if ! git rev-parse --is-inside-work-tree &>/dev/null; then
+  if ! git rev-parse --is-inside-work-tree &> /dev/null; then
     basename "$pane_path"
     return
   fi
 
   local worktree_root
-  worktree_root=$(git rev-parse --show-toplevel 2>/dev/null)
+  worktree_root=$(git rev-parse --show-toplevel 2> /dev/null)
   local worktree_name
   worktree_name=$(basename "$worktree_root")
   local diff_stats
-  diff_stats=$(git diff --numstat 2>/dev/null | awk '{add+=$1; del+=$2} END {print add, del}')
+  diff_stats=$(git diff --numstat 2> /dev/null | awk '{add+=$1; del+=$2} END {print add, del}')
   local staged_stats
-  staged_stats=$(git diff --cached --numstat 2>/dev/null | awk '{add+=$1; del+=$2} END {print add, del}')
+  staged_stats=$(git diff --cached --numstat 2> /dev/null | awk '{add+=$1; del+=$2} END {print add, del}')
 
   read -r unstaged_add unstaged_del <<< "$diff_stats"
   read -r staged_add staged_del <<< "$staged_stats"
@@ -67,5 +69,5 @@ selected=$(echo -e "$lines" | fzf --tmux 80%,60% \
 
 if [[ -n "$selected" ]]; then
   target=$(echo "$selected" | awk '{print $1}')
-  tmux switch-client -t "$target" 2>/dev/null || tmux select-window -t "$target"
+  tmux switch-client -t "$target" 2> /dev/null || tmux select-window -t "$target"
 fi

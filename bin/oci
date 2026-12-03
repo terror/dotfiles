@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 path() {
-  cd "$(dirname "$1")" &>/dev/null && printf "%s/%s" "$PWD" "${1##*/}"
+  cd "$(dirname "$1")" &> /dev/null && printf "%s/%s" "$PWD" "${1##*/}"
 }
 
 main() {

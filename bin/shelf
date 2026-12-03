@@ -24,8 +24,8 @@ if [ -n "$results" ]; then
       full_path="$dir/$selected"
 
       if [ -e "$full_path" ]; then
-          open "$full_path"
-          exit 0
+        open "$full_path"
+        exit 0
       fi
     done
 
