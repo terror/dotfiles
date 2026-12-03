@@ -2,12 +2,12 @@ attack = 0.6
 bar_gap = 1
 bar_width = 2
 colors = [
-  "#a074c4",
-  "#55b5db",
-  "#55dbbe",
-  "#9fca56",
-  "#e6cd69",
-  "#cd3f45",
+  "#a03ccc",
+  "#d04fb8",
+  "#5fc8d6",
+  "#64c8a0",
+  "#e06e6e",
+  "#e0809a",
 ]
 decay = 0.12
 headroom = 30.0
