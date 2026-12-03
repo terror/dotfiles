@@ -3,10 +3,14 @@
 set -euo pipefail
 
 brew cleanup --prune=all
+bun pm cache rm
+docker builder prune --all --force
+docker image prune --all --force
 npm cache clean --force
 pnpm store prune
 uv cache prune
 mise prune --yes
+swab --older-than 1mo ~/fork ~/src
 
 rustup toolchain list \
   | awk '!/^(stable|nightly)-/ { print $1 }' \
