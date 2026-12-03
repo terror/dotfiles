@@ -26,5 +26,5 @@ run *args:
 test:
   cargo test
 
-watch +COMMAND='test':
-  cargo watch --clear --exec "{{COMMAND}}"
+watch JOB='test':
+  bacon {{JOB}}

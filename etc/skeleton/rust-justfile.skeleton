@@ -51,7 +51,7 @@ install:
 install-dev-deps:
   rustup install nightly
   rustup update nightly
-  cargo install cargo-watch
+  cargo install bacon
 
 [group: 'release']
 publish:
@@ -88,5 +88,5 @@ update-changelog:
   git log --pretty='format:- %s' >> CHANGELOG.md
 
 [group: 'dev']
-watch +COMMAND='test':
-  cargo watch --clear --exec "{{COMMAND}}"
+watch JOB='test':
+  bacon {{JOB}}
