@@ -57,7 +57,7 @@ This:
   name and hostnames to `NAME`, enables Touch ID for `sudo`, applies the
   macOS defaults in `etc/nix-darwin/configuration.nix`, and installs the
   Homebrew packages in `etc/nix-darwin/homebrew.nix`.
-- Installs the mise tools in `etc/mise/config.toml`: runtimes, and the cargo
+- Installs the mise tools in `etc/mise.toml`: runtimes, and the cargo
   and npm packages.
 - Trusts the repository's `mise.toml` and installs the linters pinned in it.
 - Installs the `hk` pre-commit hook, which runs the checks in `hk.pkl`.
@@ -98,7 +98,7 @@ brew add --cask NAME
 `just darwin` stops if Homebrew has packages that aren't in the list. Record
 them with `brew add`, or uninstall them.
 
-Add language runtimes and cargo and npm packages to `etc/mise/config.toml`,
+Add language runtimes and cargo and npm packages to `etc/mise.toml`,
 then run `mise install`.
 
 ### MCP servers
