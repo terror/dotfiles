@@ -4,4 +4,4 @@
 [misc]
 assume_yes = true
 cleanup = true
-only = ["brew_formula", "brew_cask", "custom_commands", "mise", "rustup", "pi"]
+only = ["brew_formula", "brew_cask", "custom_commands", "mise", "rustup"]
