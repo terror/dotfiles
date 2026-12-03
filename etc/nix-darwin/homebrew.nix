@@ -432,6 +432,9 @@
       # Interpolate shell command output directly into markdown
       "terror/tap/present"
 
+      # Terminal audio spectrum visualizer
+      "terror/tap/pulse"
+
       # Linter and language server for pyproject.toml files
       "terror/tap/pyproject"
 
