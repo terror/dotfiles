@@ -9,7 +9,7 @@ My preferences for macOS. I use [strew](https://github.com/terror/strew) to mana
 ### ls /etc | less
 
 - [`bin`](https://github.com/terror/dotfiles/tree/master/bin): scripts
-- [`brewfile`](https://github.com/terror/dotfiles/blob/master/etc/brew/Brewfile): programs
+- [`homebrew`](https://github.com/terror/dotfiles/blob/master/etc/nix-darwin/homebrew.nix): programs
 - [`etc`](https://github.com/terror/dotfiles/tree/master/etc): various configuration files
 - [`functions`](https://github.com/terror/dotfiles/blob/master/etc/bash/functions): miscellaneous bash snippets
 - [`nix-darwin`](https://github.com/terror/dotfiles/tree/master/etc/nix-darwin): macos-specific settings

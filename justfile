@@ -3,11 +3,7 @@ alias c := check
 default:
   just --list
 
-install: brew mise hooks mcp
-
-[group: 'dev']
-brew-dump:
-  cd etc/brew && brew dump
+install host=`scutil --get LocalHostName`: (darwin host) mise hooks mcp
 
 [group: 'dev']
 check:
@@ -16,10 +12,6 @@ check:
 [group: 'install']
 bootstrap:
   ./bootstrap
-
-[group: 'install']
-brew:
-  brew bundle install --file=etc/brew/Brewfile
 
 [group: 'install']
 darwin host=`scutil --get LocalHostName`: nix
@@ -43,7 +35,7 @@ mcp:
   bin/mcp-sync
 
 [group: 'install']
-mise: brew
+mise:
   mise trust
   mise install
 

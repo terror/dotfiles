@@ -6,7 +6,6 @@ shell = [
   ["git submodule update --init --recursive", "Installing submodules"],
   'command -v brew > /dev/null || /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"',
   "brew install just",
-  "just install",
 ]
 
 [link]
@@ -15,7 +14,6 @@ shell = [
 "~/.bashrc" = "etc/bash/bashrc"
 "~/.bin" = "bin"
 "~/.bp" = "etc/bp"
-"~/.brewfile" = "etc/brew/Brewfile"
 "~/.claude/CLAUDE.md" = "etc/agents.md"
 "~/.claude/settings.json" = "etc/claude/settings.json"
 "~/.claude/skills/dotfiles" = "etc/claude/plugin"

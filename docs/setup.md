@@ -29,21 +29,14 @@ This downloads `strew` and applies `strew.toml`, which:
 
 - Links config files into `~`.
 - Initializes git submodules (the zsh plugins and tpm).
-- Installs Homebrew and `just`, then runs `just install`, which:
-  - Installs the Brewfile.
-  - Installs the mise tools in `etc/mise/config.toml`: Rust, Node, Python,
-    and the cargo and npm packages.
-  - Trusts the repository's `mise.toml` and installs the linters pinned in
-    it.
-  - Installs the `hk` pre-commit hook, which runs the checks in `hk.pkl`.
-  - Loads the MCP servers in `etc/mcp.json` into Codex and OpenCode.
+- Installs Homebrew and `just`.
 
 It then applies `box/NAME/strew.toml` if one exists for this machine's
 hostname.
 
 Expect `sudo` prompts from the Homebrew installer.
 
-### 4. Name the machine and apply nix-darwin
+### 4. Name the machine and install
 
 Pick a short name for the machine, and add it to
 `etc/nix-darwin/flake.nix`:
@@ -55,13 +48,23 @@ darwinConfigurations.NAME = host "NAME";
 Then run:
 
 ```sh
-just darwin NAME
+just install NAME
 ```
 
-This installs Nix if needed, sets the computer name and hostnames to `NAME`,
-enables Touch ID for `sudo`, and applies the macOS defaults in
-`etc/nix-darwin/configuration.nix`. After the first run, `just darwin`
-picks up the name automatically.
+This:
+
+- Installs Nix if needed, then applies nix-darwin, which sets the computer
+  name and hostnames to `NAME`, enables Touch ID for `sudo`, applies the
+  macOS defaults in `etc/nix-darwin/configuration.nix`, and installs the
+  Homebrew packages in `etc/nix-darwin/homebrew.nix`.
+- Installs the mise tools in `etc/mise/config.toml`: runtimes, and the cargo
+  and npm packages.
+- Trusts the repository's `mise.toml` and installs the linters pinned in it.
+- Installs the `hk` pre-commit hook, which runs the checks in `hk.pkl`.
+- Loads the MCP servers in `etc/mcp.json` into Codex and OpenCode.
+
+After the first run, `just install` and `just darwin` pick up the name
+automatically.
 
 ### 5. Authenticate
 
@@ -80,6 +83,15 @@ secrets in `etc/secrets.env`.
 - Open a new shell so it picks up `~/.zshrc`.
 - Install the tmux plugins by pressing `C-a I` inside tmux.
 - Launch `nvim` once, so lazy.nvim can install its plugins.
+
+### Installing software
+
+Add apps and command-line tools to `etc/nix-darwin/homebrew.nix`, then run
+`just darwin`. It also uninstalls Homebrew packages that aren't listed, so
+`brew install` only lasts until the next run.
+
+Add language runtimes and cargo and npm packages to `etc/mise/config.toml`,
+then run `mise install`.
 
 ### MCP servers
 
