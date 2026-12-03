@@ -3,7 +3,7 @@
 import re, sys
 
 STATE = re.compile(
-  r'^\[(projects\.|hooks\.state|marketplaces\.|notice\]|mcp_servers\.(node_repl|computer-use)\b)'
+  r'^\[(projects\.|hooks\.state|marketplaces\.openai-|notice\]|mcp_servers\.(node_repl|computer-use)\b)'
 )
 
 lines, skip = [], False

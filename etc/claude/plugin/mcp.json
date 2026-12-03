@@ -7,13 +7,12 @@
     },
     "chrome-devtools": {
       "type": "stdio",
-      "command": "npx",
-      "args": ["-y", "chrome-devtools-mcp@latest", "--autoConnect"]
+      "command": "chrome-devtools-mcp",
+      "args": ["--autoConnect"]
     },
     "playwright": {
       "type": "stdio",
-      "command": "npx",
-      "args": ["-y", "@playwright/mcp@latest"]
+      "command": "playwright-mcp"
     },
     "railway": {
       "type": "stdio",
@@ -22,12 +21,15 @@
     },
     "shadcn": {
       "type": "stdio",
-      "command": "npx",
-      "args": ["-y", "shadcn@latest", "mcp"]
+      "command": "shadcn",
+      "args": ["mcp"]
     },
     "vercel": {
       "type": "http",
-      "url": "https://mcp.vercel.com"
+      "url": "https://mcp.vercel.com",
+      "oauth": {
+        "scope": "openid offline_access"
+      }
     }
   }
 }
