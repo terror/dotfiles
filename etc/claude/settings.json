@@ -1,9 +1,17 @@
 {
+  "env": {
+    "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE": "1"
+  },
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
   "model": "opus",
   "hooks": {},
   "enabledPlugins": {
     "rust-analyzer-lsp@claude-plugins-official": true
   },
+  "spinnerTipsEnabled": false,
   "modelSettings": {
     "claude-opus-5-5": {
       "effortLevel": "high"
@@ -13,13 +21,5 @@
     }
   },
   "tui": "fullscreen",
-  "skipDangerousModePermissionPrompt": true,
-  "spinnerTipsEnabled": false,
-  "attribution": {
-    "commit": "",
-    "pr": ""
-  },
-  "env": {
-    "CLAUDE_CODE_EXPERIMENTAL_CODE_MODE": "1"
-  }
+  "skipDangerousModePermissionPrompt": true
 }
