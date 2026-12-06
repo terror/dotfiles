@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+lsof -iTCP -sTCP:LISTEN -n -P \
+  | awk 'NR > 1 { sub(/.*:/, "", $9); print $9, $2 }' \
+  | sort -n -u \
+  | while read -r port pid; do
+    echo "Port $port: $(ps -p "$pid" -o command=) (PID: $pid)"
+  done
