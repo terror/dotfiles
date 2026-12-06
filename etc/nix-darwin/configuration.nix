@@ -35,6 +35,8 @@
     NSAutomaticSpellingCorrectionEnabled = false;
   };
 
+  system.defaults.controlcenter.BatteryShowPercentage = true;
+
   system.defaults.desktopservices = {
     DSDontWriteNetworkStores = true;
     DSDontWriteUSBStores = true;
