@@ -453,6 +453,9 @@
       # Arbitrary precision calculator language
       "terror/tap/val"
 
+      # Profile plugin startup times for Vim and Neovim
+      "terror/tap/vim-profiler"
+
       # Simple git worktree manager
       "terror/tap/wt"
     ];
