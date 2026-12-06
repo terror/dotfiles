@@ -23,6 +23,7 @@
 
   system.defaults.NSGlobalDomain = {
     AppleInterfaceStyle = "Dark";
+    AppleKeyboardUIMode = 2;
     ApplePressAndHoldEnabled = false;
     InitialKeyRepeat = 15;
     KeyRepeat = 2;
