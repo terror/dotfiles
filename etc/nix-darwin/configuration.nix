@@ -50,6 +50,7 @@
 
   system.defaults.finder = {
     AppleShowAllExtensions = true;
+    FXDefaultSearchScope = "SCcf";
     FXEnableExtensionChangeWarning = false;
     FXPreferredViewStyle = "Nlsv";
     ShowPathbar = true;
