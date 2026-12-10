@@ -31,6 +31,7 @@ node = "latest"
 "npm:agent-browser" = { version = "latest", postinstall = "agent-browser install" }
 "npm:chrome-devtools-mcp" = "latest"
 "npm:shadcn" = "latest"
+"npm:vercel" = "latest"
 python = "3.12"
 rust = "stable"
 zig = "latest"
