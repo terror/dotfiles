@@ -390,6 +390,9 @@
       # Google's JavaScript engine
       "v8"
 
+      # Standalone JIT-style runtime for WebAssembly, using Cranelift
+      "wasmtime"
+
       # Executes a program periodically, showing output fullscreen
       "watch"
 
