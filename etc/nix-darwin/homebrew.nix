@@ -532,6 +532,9 @@
       # Open-source software for live streaming and screen recording
       "obs"
 
+      # Get up and running with large language models locally
+      "ollama-app"
+
       # Replacement for Docker Desktop
       "orbstack"
 
