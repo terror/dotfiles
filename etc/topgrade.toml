@@ -1,4 +1,5 @@
 [commands]
+"Determinate Nix" = "sudo determinate-nixd upgrade"
 "MCP servers" = "just --justfile ~/dotfiles/justfile mcp"
 "Neovim" = "nvim --headless '+Lazy! sync' '+MasonUpdate' +qa"
 "Submodules" = "git -C ~/dotfiles submodule update --remote"
