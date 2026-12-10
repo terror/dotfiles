@@ -568,5 +568,12 @@
       # Gecko based web browser
       "zen"
     ];
+
+    masApps = {
+      Kindle = 302584613;
+      "Okta Verify" = 490179405;
+      Things = 904280696;
+      Xcode = 497799835;
+    };
   };
 }
