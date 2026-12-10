@@ -219,6 +219,9 @@
       # Powerful, lightweight programming language
       "lua"
 
+      # Mac App Store command-line interface
+      "mas"
+
       # Java-based project management
       "maven"
 
