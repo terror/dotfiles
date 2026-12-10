@@ -35,6 +35,8 @@
     NSAutomaticSpellingCorrectionEnabled = false;
   };
 
+  system.defaults.WindowManager.EnableTiledWindowMargins = false;
+
   system.defaults.controlcenter.BatteryShowPercentage = true;
 
   system.defaults.desktopservices = {
