@@ -10,6 +10,8 @@
 
   nixpkgs.hostPlatform = "aarch64-darwin";
 
+  power.sleep.display = 60;
+
   programs.zsh = {
     enableBashCompletion = false;
     enableCompletion = false;
