@@ -5,6 +5,10 @@ steps {
     glob = ".github/workflows/*.yaml"
     check = "actionlint {{files}}"
   }
+  ["nix-eval"] {
+    glob = "etc/nix-darwin/*"
+    check = "nix eval --json ./etc/nix-darwin#darwinConfigurations --apply 'builtins.mapAttrs (_: host: host.system.drvPath)'"
+  }
   ["nixfmt"] {
     glob = "**/*.nix"
     check = "nixfmt --check {{files}}"
