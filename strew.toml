@@ -9,6 +9,7 @@ shell = [
 ]
 
 [link]
+"~/.agents/skills/write-post" = "etc/skills/write-post"
 "~/.aliases" = "etc/bash/aliases"
 "~/.bash_profile" = "etc/bash/bash_profile"
 "~/.bashrc" = "etc/bash/bashrc"
@@ -17,6 +18,7 @@ shell = [
 "~/.claude/CLAUDE.md" = "etc/agents.md"
 "~/.claude/settings.json" = "etc/claude/settings.json"
 "~/.claude/skills/dotfiles" = "etc/claude/plugin"
+"~/.claude/skills/write-post" = "etc/skills/write-post"
 "~/.codex/AGENTS.md" = "etc/agents.md"
 "~/.codex/config.toml" = "etc/codex/config.toml"
 "~/.config/alacritty/alacritty.toml" = "etc/alacritty.toml"
