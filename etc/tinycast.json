@@ -2,11 +2,11 @@
   "general": {
     "launcherShortcut": "cmd+space",
     "showInMenuBar": false,
-    "automaticallyCheckForUpdates": true,
-    "popToRootSeconds": 0,
+    "automaticallyCheckForUpdates": false,
+    "popToRootSeconds": 90,
     "escapeKeyBehavior": "navigateBackOrClose",
     "autoSwitchInputSource": null,
-    "supportReminders": true,
+    "supportReminders": false,
     "language": "en"
   },
   "appearance": {
@@ -205,7 +205,7 @@
     "commands": {}
   },
   "calendar": {
-    "showInLauncher": true,
+    "showInLauncher": false,
     "launcherLimit": 5,
     "span": "todayAndTomorrow",
     "joinWindowMinutes": 5,
