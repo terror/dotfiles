@@ -1,4 +1,5 @@
 {
+  "capture.enabled": false,
   "labs.hide_menu_bar_icon": true,
   "release_microphone_while_idle": true,
   "show_dock_icon": false,
