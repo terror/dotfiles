@@ -5,6 +5,8 @@
     onActivation.cleanup = "check";
 
     taps = [
+      "anomalyco/tap"
+
       {
         name = "terror/tap";
         trusted = true;
@@ -570,6 +572,9 @@
 
       # Gecko based web browser
       "zen"
+
+      # Local voice dictation
+      "anomalyco/tap/hex"
     ];
 
     masApps = {
