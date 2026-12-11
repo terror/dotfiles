@@ -23,6 +23,8 @@
     touchIdAuth = true;
   };
 
+  system.defaults.CustomUserPreferences."com.abueammar.tinycast".settingsFileEnabled = true;
+
   system.defaults.NSGlobalDomain = {
     AppleInterfaceStyle = "Dark";
     AppleKeyboardUIMode = 2;
