@@ -29,11 +29,15 @@ darwin host=`scutil --get LocalHostName`: nix
   sudo "${rebuild[@]}" switch --flake "./etc/nix-darwin#{{host}}"
 
 [group: 'install']
+hex:
+  hex settings apply etc/hex.json
+
+[group: 'install']
 hooks: mise
   mise exec -- hk install
 
 [group: 'install']
-install host=`scutil --get LocalHostName`: (darwin host) mise hooks mcp plugins
+install host=`scutil --get LocalHostName`: (darwin host) mise hex hooks mcp plugins
 
 [group: 'install']
 mcp:

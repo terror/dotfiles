@@ -1,0 +1,5 @@
+{
+  "release_microphone_while_idle": true,
+  "transcription.language": "en",
+  "transcription.model": "cohere_transcribe_2"
+}
