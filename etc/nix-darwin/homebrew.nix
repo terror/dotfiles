@@ -541,9 +541,6 @@
       # Replacement for Docker Desktop
       "orbstack"
 
-      # Control your tools with a few keystrokes
-      "raycast"
-
       # Move and resize windows using keyboard shortcuts or snap areas
       "rectangle"
 
@@ -561,6 +558,9 @@
 
       # Minimal GUI for AI code agents
       "t3-code"
+
+      # Application launcher and productivity tool
+      "tinycast"
 
       # Development environment
       "vagrant"
