@@ -1,5 +1,7 @@
 {
+  "labs.hide_menu_bar_icon": true,
   "release_microphone_while_idle": true,
+  "show_dock_icon": false,
   "sound_effects": false,
   "transcription.language": "en",
   "transcription.model": "cohere_transcribe_2"
