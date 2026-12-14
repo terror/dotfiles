@@ -33,10 +33,12 @@ browser = google-chrome
 
 [filter "codex"]
 clean = ~/.bin/codex-config-clean
+smudge = cat
 required = true
 
 [filter "pi-settings"]
 clean = ~/.bin/pi-settings-clean
+smudge = cat
 required = true
 
 [filter "lfs"]
