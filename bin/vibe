@@ -12,6 +12,7 @@ COMMANDS = {
   "claude": ["claude", "--dangerously-skip-permissions"],
   "codex": ["codex", "--dangerously-bypass-approvals-and-sandbox"],
   "cursor": ["cursor-agent", "--force"],
+  "mistral": ["/opt/homebrew/bin/vibe", "--auto-approve"],
   "opencode": ["opencode", "--auto"],
   "pi": ["pi"],
 }

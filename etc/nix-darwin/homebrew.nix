@@ -236,6 +236,9 @@
       # Polyglot runtime manager (asdf rust clone)
       "mise"
 
+      # Minimal CLI coding agent
+      "mistral-vibe"
+
       # MIT/GNU Scheme development tools and runtime library
       "mit-scheme"
 
