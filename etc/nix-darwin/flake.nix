@@ -18,7 +18,6 @@
             ./configuration.nix
             ./homebrew.nix
             {
-              networking.computerName = name;
               networking.hostName = name;
             }
           ];

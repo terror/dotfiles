@@ -53,10 +53,10 @@ just install NAME
 
 This:
 
-- Installs Nix if needed, then applies nix-darwin, which sets the computer
-  name and hostnames to `NAME`, enables Touch ID for `sudo`, applies the
-  macOS defaults in `etc/nix-darwin/configuration.nix`, and installs the
-  Homebrew packages in `etc/nix-darwin/homebrew.nix`.
+- Installs Nix if needed, then applies nix-darwin, which sets the hostnames
+  to `NAME`, enables Touch ID for `sudo`, applies the macOS defaults in
+  `etc/nix-darwin/configuration.nix`, and installs the Homebrew packages in
+  `etc/nix-darwin/homebrew.nix`.
 - Installs the mise tools in `etc/mise.toml`: runtimes, and the cargo
   and npm packages.
 - Trusts the repository's `mise.toml` and installs the linters pinned in it.
@@ -66,6 +66,10 @@ This:
 
 After the first run, `just install` and `just darwin` pick up the name
 automatically.
+
+nix-darwin leaves the computer name alone, so set it in System Settings →
+General → About → Name. It's the name shown in AirDrop and your Apple
+Account's device list, so pick one that tells your Macs apart.
 
 ### 5. Authenticate
 
