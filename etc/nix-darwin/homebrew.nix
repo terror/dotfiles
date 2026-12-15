@@ -543,6 +543,9 @@
       # Get up and running with large language models locally
       "ollama-app"
 
+      # Android file transfer
+      "openmtp"
+
       # Replacement for Docker Desktop
       "orbstack"
 
