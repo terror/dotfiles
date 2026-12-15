@@ -1,8 +1,8 @@
 {
-  "model": "openai/gpt-6-astra",
+  "model": "opencode/deepseek-v4.1-flash-free",
   "agent": {
     "build": {
-      "model": "openai/gpt-6-astra",
+      "model": "opencode/deepseek-v4.1-flash-free",
       "variant": "high"
     }
   },
