@@ -17,7 +17,7 @@
     "railway": {
       "type": "stdio",
       "command": "railway",
-      "args": ["mcp"]
+      "args": ["mcp", "local"]
     },
     "shadcn": {
       "type": "stdio",
