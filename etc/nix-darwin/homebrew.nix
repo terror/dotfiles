@@ -437,6 +437,9 @@
       # Coding agent focused on performance and simplicity
       "terror/tap/kotomori"
 
+      # Native control plane for coding agents
+      "terror/tap/mikage"
+
       # Session picker for opencode
       "terror/tap/ocs"
 
