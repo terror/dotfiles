@@ -431,6 +431,9 @@
       # Back up and search your shell history with SQLite
       "terror/tap/honu"
 
+      # JavaScript engine written in Blood
+      "terror/tap/ichor"
+
       # Language server for just
       "terror/tap/just-lsp"
 
@@ -439,6 +442,9 @@
 
       # Native control plane for coding agents
       "terror/tap/mikage"
+
+      # Native note taking application
+      "terror/tap/nagi"
 
       # Session picker for opencode
       "terror/tap/ocs"
@@ -584,6 +590,9 @@
 
       # Local voice dictation
       "anomalyco/tap/hex"
+
+      # Durable agent orchestrator
+      "terror/tap/lab"
     ];
 
     masApps = {
