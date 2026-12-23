@@ -440,12 +440,6 @@
       # Coding agent focused on performance and simplicity
       "terror/tap/kotomori"
 
-      # Native control plane for coding agents
-      "terror/tap/mikage"
-
-      # Native note taking application
-      "terror/tap/nagi"
-
       # Session picker for opencode
       "terror/tap/ocs"
 
@@ -593,6 +587,12 @@
 
       # Durable agent orchestrator
       "terror/tap/lab"
+
+      # Native control plane for coding agents
+      "terror/tap/mikage"
+
+      # Native note taking application
+      "terror/tap/nagi"
     ];
 
     masApps = {
