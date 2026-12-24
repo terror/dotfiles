@@ -56,6 +56,8 @@
       # Cross-platform make
       "cmake"
 
+      "cocoapods"
+
       # GNU File, Shell, and Text utilities
       "coreutils"
 
