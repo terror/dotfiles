@@ -1,0 +1,78 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+MODEL="${DEEPSEEK_MODEL:-opencode-go/deepseek-v4.1-flash}"
+
+usage() {
+  cat >&2 << 'EOF'
+usage: deepseek run <worktree> <brief> <log> [session]
+       deepseek report <log>
+EOF
+
+  exit 2
+}
+
+report() {
+  local log="$1"
+
+  jq --raw-input --raw-output --slurp '
+    [split("\n")[] | fromjson? | objects] as $events
+    | ($events | map(select(.type == "tool_use"))) as $tools
+    | "session: \($events[0].sessionID // "none")",
+      "tools: \($tools | length)",
+      ($tools[-5:][] | "  \(.part.tool) \(.part.state.status) \(
+        .part.state.input
+        | .command // .filePath // .path // ""
+        | gsub("\\s+"; " ")
+        | .[:100]
+      )"),
+      ($events[] | select(.type == "error") | "error: \(tojson)"),
+      "",
+      ($events | map(select(.type == "text")) | last | .part.text // "no reply yet")
+  ' "$log"
+}
+
+run() {
+  local worktree="$1" brief="$2" log="$3" session="${4:-}"
+
+  local arguments=(
+    --standalone
+    --model "$MODEL"
+    --title "$(basename "$brief" .md)"
+    --format json
+  )
+
+  if [[ -n $session ]]; then
+    arguments+=(--session "$session")
+  fi
+
+  local message status=0
+
+  message="$(< "$brief")"
+
+  (
+    cd "$worktree"
+
+    env -i HOME="$HOME" PATH="$PATH" TERM=xterm-256color \
+      opencode run "${arguments[@]}" "$message" < /dev/null
+  ) > "$log" 2>&1 || status=$?
+
+  report "$log"
+
+  return "$status"
+}
+
+case "${1:-}" in
+  report)
+    [[ $# -eq 2 ]] || usage
+    report "$2"
+    ;;
+  run)
+    [[ $# -eq 4 || $# -eq 5 ]] || usage
+    run "${@:2}"
+    ;;
+  *)
+    usage
+    ;;
+esac
